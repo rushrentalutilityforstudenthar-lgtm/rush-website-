@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rentalyze Smart Hub</title>
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- ================= Header Section ================= -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">Rentalyze Smart Hub</div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>Smart Property Management</h1>
+            <p>Your dashboard to control rentals & connected devices.</p>
+            <a href="#features" class="btn btn-primary">Learn More</a>
+        </div>
+    </header>
+
+    <!-- ================= Features Section ================= -->
+    <section id="features" class="features">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Dashboard Control</h3>
+                <p>All your properties at a glance.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Smart Devices</h3>
+                <p>Connect and automate devices easily.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Real Time Updates</h3>
+                <p>Stay informed with instant notifications.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= About Section ================= -->
+    <section id="about" class="about">
+        <h2>About Rentalyze Smart Hub</h2>
+        <p>This platform helps property managers and tenants interact with smart systems more easily — property control, analytics, automation, and tenant management in one place.</p>
+    </section>
+
+    <!-- ================= Contact Section ================= -->
+    <footer id="contact" class="footer">
+        <h2>Contact Us</h2>
+        <p>Email: example@rentalyze.com</p>
+        <p>Phone: +123-456-7890</p>
+        <p>© 2026 Rentalyze Smart Hub</p>
+    </footer>
+</body>
+</html>
